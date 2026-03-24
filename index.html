@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sort the Animals - Drag & Drop Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>🌿 Sort the Animals 🐾</h1>
+<p>Drag the animals and drop them in the correct category.</p>
+
+<button id="finishBtn">Finish</button>
+
+<div id="game-area">
+
+    <!-- Animals -->
+    <div id="animals"></div>
+
+    <!-- Categories -->
+    <div id="categories">
+        <div class="category" data-type="mammal">🦁 Mammal</div>
+        <div class="category" data-type="bird">🦅 Bird</div>
+        <div class="category" data-type="reptile">🦎 Reptile</div>
+        <div class="category" data-type="amphibian">🐸 Amphibian</div>
+        <div class="category" data-type="fish">🐟 Fish</div>
+        <div class="category" data-type="invertebrate">🪲 Invertebrate</div>
+    </div>
+
+</div>
+
+<h2 id="score">Score: 0</h2>
+<div id="result"></div>
+
+<footer>
+    <p>© 2026 Sort the Animals Game. Created for educational purposes. All rights reserved.</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
